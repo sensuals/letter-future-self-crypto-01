@@ -8,14 +8,14 @@ import os
 
 LETTER = (
     "Dear future me,\n"
-    "I put $2,800 of the wedding fund in a coin two months before the "
-    "wedding. It fell 55%. We married with daisies, not lilies; the "
-    "photographer left at hour four, not eight. I never told her why. "
-    "I kept saying sorry for the daisies. On our anniversary I told "
+    "I put $2,800 of the fund in a memecoin a coworker called early. "
+    "In a week it fell 55%: $1,540 gone, the lilies and photo hours "
+    "5-8. We married with daisies; he left at four. I never told her "
+    "why. I kept saying sorry for the daisies. A year later I told "
     "her. She went quiet. 'I wondered why you kept apologizing for "
-    "the daisies.' Now payday sends wedding money to an account with "
-    "no trading app. In our anniversary photo I am looking at her, "
-    "not at the camera.\n"
+    "the daisies.' Payday sends dated savings to a joint account she "
+    "checks; no exchange app touches it. In that anniversary photo I "
+    "look at her, not the camera.\n"
     "Love,\n"
     "Me"
 )
