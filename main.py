@@ -7,12 +7,17 @@ no network, no clock, no randomness, standard library only.
 import os
 
 LETTER = (
-    "Dear future me, remember the night I kept 0.4 BTC on an exchange "
-    "because moving it felt like paperwork. At 2:13 a.m. withdrawals "
-    "froze, and by breakfast the balance was a screenshot, not money. "
-    "I learned custody is not a setting; it is the whole lesson. Now I "
-    "withdraw the same day I buy and test with a small amount first. "
-    "Keep the keys where only your hands can reach them."
+    "Dear future me,\n"
+    "I put $2,800 of the wedding fund in a coin two months before the "
+    "wedding. It fell 55%. We married with daisies, not lilies; the "
+    "photographer left at hour four, not eight. I never told her why. "
+    "I kept saying sorry for the daisies. On our anniversary I told "
+    "her. She went quiet. 'I wondered why you kept apologizing for "
+    "the daisies.' Now payday sends wedding money to an account with "
+    "no trading app. In our anniversary photo I am looking at her, "
+    "not at the camera.\n"
+    "Love,\n"
+    "Me"
 )
 
 # The competition gate accepts 1 to 500 UTF-8 characters; keep the
